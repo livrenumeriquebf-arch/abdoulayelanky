@@ -354,9 +354,8 @@ export default function Portfolio() {
           {/* title */}
           <div className="reveal reveal-delay-2">
             <p className="text-base md:text-lg text-blue-200 max-w-2xl leading-relaxed font-medium">
-              Spécialiste en engagement des jeunes et amélioration de l'accès aux services&nbsp;|&nbsp;
-              Expérience en santé communautaire &amp; communication sociale&nbsp;|&nbsp;
-              Approche terrain orientée impact et relation usager
+              Juriste en DSSR & droits humains | Santé communautaire, changement social et protection des populations vulnérables| digital health| Système de santé. 
+
             </p>
           </div>
 
@@ -460,7 +459,7 @@ export default function Portfolio() {
               </div>
               <TimelineItem
                 icon={GraduationCap}
-                title="Licence en Droit Professionnel et Privé"
+                title="Licence Professionnelle en Droit, option Droit des Affaires"
                 org="Université Libre du Burkina"
                 orgUrl="https://universitelibreduburkina.org/"
                 delay={0}
@@ -686,7 +685,7 @@ export default function Portfolio() {
             <ExpertiseCard icon={Heart} title="Santé Communautaire"
               desc="Approche terrain centrée sur les besoins réels des communautés et les dynamiques locales."
               color="#16A34A" />
-            <ExpertiseCard icon={Shield} title="SSR / PF"
+            <ExpertiseCard icon={Shield} title="DSSR / PF"
               desc="Santé sexuelle et reproductive, planification familiale — conseil et orientation."
               color="#22C55E" />
             <ExpertiseCard icon={Activity} title="Santé mentale"
